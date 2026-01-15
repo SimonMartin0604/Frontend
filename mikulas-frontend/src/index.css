@@ -1,0 +1,91 @@
+body {
+  background: linear-gradient(135deg, #ffffff 0%, #ffe6e6 100%);
+  font-family: 'Arial', sans-serif;
+  min-height: 100vh;
+  color: #333;
+}
+
+nav {
+  background: linear-gradient(135deg, #dc3545 0%, #b02a37 100%) !important;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+nav a {
+  color: white !important;
+  font-weight: bold;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+nav a:hover {
+  color: #ffe6e6 !important;
+}
+
+.card {
+  border: none;
+  border-radius: 15px;
+  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+  background: #ffffff;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 20px rgba(0, 0, 0, 0.15);
+}
+
+.btn {
+  border-radius: 25px;
+  font-weight: bold;
+  transition: all 0.3s;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, #dc3545 0%, #b02a37 100%);
+  border: none;
+}
+
+.btn-primary:hover {
+  background: linear-gradient(135deg, #b02a37 0%, #dc3545 100%);
+  transform: scale(1.05);
+}
+
+.btn-danger {
+  background: linear-gradient(135deg, #dc3545 0%, #b02a37 100%);
+  border: none;
+}
+
+.btn-danger:hover {
+  background: linear-gradient(135deg, #b02a37 0%, #dc3545 100%);
+  transform: scale(1.05);
+}
+
+.btn-success {
+  background: linear-gradient(135deg, #28a745 0%, #218838 100%);
+  border: none;
+}
+
+.btn-success:hover {
+  background: linear-gradient(135deg, #218838 0%, #28a745 100%);
+  transform: scale(1.05);
+}
+
+.form-control, .form-select {
+  border-radius: 10px;
+  border: 2px solid #ddd;
+  transition: border-color 0.3s;
+}
+
+.form-control:focus, .form-select:focus {
+  border-color: #dc3545;
+  box-shadow: 0 0 0 0.2rem rgba(220, 53, 69, 0.25);
+}
+
+h1, h2, h3 {
+  color: #dc3545;
+  font-weight: bold;
+}
+
+.container {
+  max-width: 1200px;
+}

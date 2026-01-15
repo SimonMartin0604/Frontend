@@ -4,9 +4,10 @@ import './index.css'
 import App from './App'
 import { createBrowserRouter, RouterProvider } from 'react-router-dom'
 import { Main } from './pages/Main'
-import { Gyerekek } from './pages/Gyerekek'
-import { Ajandekok } from './pages/Ajandekok'
-import { ApiProvider } from './apiContext'
+import { Children } from './pages/Children'
+import { ChildDetail } from './pages/ChildDetail'
+import { GiftsPage } from './pages/Gifts'
+import { SantaProvider } from './context/mikulasContext'
 
 const router = createBrowserRouter([
 	{
@@ -14,16 +15,17 @@ const router = createBrowserRouter([
 		element: <App />,
 		children: [
 			{ index: true, element: <Main /> },
-			{ path: 'gyerekek', element: <Gyerekek /> },
-			{ path: 'ajandekok', element: <Ajandekok /> },
+			{ path: 'children', element: <Children /> },
+			{ path: 'children/:id', element: <ChildDetail /> },
+			{ path: 'gifts', element: <GiftsPage /> },
 		],
 	},
 ])
 
 createRoot(document.getElementById('root')!).render(
 	<StrictMode>
-		<ApiProvider>
+		<SantaProvider>
 			<RouterProvider router={router} />
-		</ApiProvider>
+		</SantaProvider>
 	</StrictMode>,
 )

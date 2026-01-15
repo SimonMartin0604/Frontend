@@ -1,4 +1,3 @@
-import './App.css'
 import { NavLink, Outlet } from 'react-router-dom'
 
 function App() {
@@ -8,10 +7,10 @@ function App() {
         <NavLink to="/" style={({ isActive }) => ({ marginRight: '20px', textDecoration: isActive ? 'underline' : 'none' })}>
           Főoldal
         </NavLink>
-        <NavLink to="/gyerekek" style={({ isActive }) => ({ marginRight: '20px', textDecoration: isActive ? 'underline' : 'none' })}>
+        <NavLink to="/children" style={({ isActive }) => ({ marginRight: '20px', textDecoration: isActive ? 'underline' : 'none' })}>
           Gyerekek
         </NavLink>
-        <NavLink to="/ajandekok" style={({ isActive }) => ({ marginRight: '20px', textDecoration: isActive ? 'underline' : 'none' })}>
+        <NavLink to="/gifts" style={({ isActive }) => ({ marginRight: '20px', textDecoration: isActive ? 'underline' : 'none' })}>
           Ajándékok
         </NavLink>
       </nav>
